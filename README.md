@@ -2,6 +2,7 @@
 Certification RNCP38777 - Bloc 1 : Concevoir et piloter la gouvernance des données
 
 Project Overview
+
 Objective:
 Design and pilot a Data & AI Governance framework for Spotify, ensuring compliance with GDPR, CCPA, PCI-DSS, and AI governance expectations while improving data quality, model-readiness, and operational efficiency.
 
